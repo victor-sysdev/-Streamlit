@@ -1,2 +1,2 @@
-# -Streamlit
+# Streamlit
 Conhecendo o Streamlit
